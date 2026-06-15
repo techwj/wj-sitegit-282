@@ -1,0 +1,136 @@
+# Validation Report - full-body-fat-burn-workout
+
+Generated: 2026-06-05T16:00:18.389043
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: Future of Beginner Full Body Fat Burn Workout 101: Complete Beginner's Guide
+- ✓ Article word count OK: Everything You Need to Know About Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: The Hidden Secrets of Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: Common Mistakes in Beginner Full Body Fat Burn Workout 101: Complete Beginner's Guide
+- ✓ Article word count OK: Essential Future of Beginner Full Body Fat Burn Workout Techniques You Should Know
+- ✓ Article word count OK: Exploring the World of Common Mistakes in Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: Beginner Full Body Fat Burn Workout 101: Complete Beginner's Guide
+- ✓ Article word count OK: Beginner Full Body Fat Burn Workout Tips and Best Practices 101: Complete Beginner's Guide
+- ✓ Article word count OK: Mastering Beginner Full Body Fat Burn Workout: Everything You Need to Know in Easy Steps
+- ✓ Article word count OK: Essential Common Mistakes in Beginner Full Body Fat Burn Workout Techniques You Should Know
+- ✓ Article word count OK: Common Mistakes in Beginner Full Body Fat Burn Workout: Must-Read Insights and Reviews
+- ✓ Article word count OK: Understanding Beginner Full Body Fat Burn Workout Tips and Best Practices: A Deep Dive
+- ✓ Article word count OK: The Ultimate Guide to Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: Understanding Beginner Full Body Fat Burn Workout: A Deep Dive
+- ✓ Article word count OK: Beginner Full Body Fat Burn Workout in 2026: Current Trends: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Proven Strategies for Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: Why Advanced Beginner Full Body Fat Burn Workout Techniques is Trending in 2026
+- ✓ Article word count OK: The Hidden Secrets of Common Mistakes in Beginner Full Body Fat Burn Workout
+- ✓ Article word count OK: Why Advanced Advanced Full Body Fat Burn Workout Techniques is Trending in 2026
+- ✓ Article word count OK: Advanced Full Body Fat Burn Workout in 2026: Current Trends: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Understanding Future of Advanced Full Body Fat Burn Workout: A Deep Dive
+- ✓ Article word count OK: The History of Advanced Full Body Fat Burn Workout 101: Complete Beginner's Guide
+- ✓ Article word count OK: Everything You Need to Know About Advanced Advanced Full Body Fat Burn Workout Techniques
+- ✓ Article word count OK: Exploring the World of Advanced Full Body Fat Burn Workout
+- ✓ Article word count OK: The Best Resources for Advanced Full Body Fat Burn Workout for Beginners
+- ✓ Article word count OK: Why Common Mistakes in Advanced Full Body Fat Burn Workout is Trending in 2026
+- ✓ Article word count OK: Exploring the World of Advanced Advanced Full Body Fat Burn Workout Techniques
+- ✓ Article word count OK: Essential Advanced Full Body Fat Burn Workout: Everything You Need to Know Techniques You Should Know
+- ✓ Article word count OK: Everything You Need to Know About Common Mistakes in Advanced Full Body Fat Burn Workout
+- ✓ Article word count OK: Unlock Your Advanced Full Body Fat Burn Workout for Beginners Potential Now!
+- ✓ Article word count OK: Mastering Advanced Full Body Fat Burn Workout in 2026: Current Trends in Easy Steps
+- ✓ Article word count OK: The Lowdown on Advanced Full Body Fat Burn Workout: Everything You Need to Know
+- ✓ Article word count OK: Advanced Full Body Fat Burn Workout: From Beginner to Expert
+- ✓ Article word count OK: The Best Resources for Advanced Full Body Fat Burn Workout: Everything You Need to Know
+- ✓ Article word count OK: Essential Advanced Full Body Fat Burn Workout Tips and Best Practices Techniques You Should Know
+- ✓ Article word count OK: The Truth About The History of Advanced Full Body Fat Burn Workout
+- ✓ Article word count OK: Advanced Full Body Fat Burn Workout Tips Techniques: Must-Read Insights and Reviews
+- ✓ Article word count OK: Everything You Need to Know About Full Body Fat Burn Workout Tips
+- ✓ Article word count OK: Mastering Full Body Fat Burn Workout Tips in Easy Steps
+- ✓ Article word count OK: Why Full Body Fat Burn Workout Tips: Everything You Need to Know is Trending in 2026
+- ✓ Article word count OK: Why Full Body Fat Burn Workout Tips is Trending in 2026
+- ✓ Article word count OK: Everything You Need to Know About Full Body Fat Burn Workout Tips: Everything You Need to Know
+- ✓ Article word count OK: Everything You Need to Know About Future of Full Body Fat Burn Workout Tips
+- ✓ Article word count OK: Full Body Fat Burn Workout Tips: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Everything You Need to Know About The History of Full Body Fat Burn Workout Tips
+- ✓ Article word count OK: Everything You Need to Know About Full Body Fat Burn Workout Tips
+- ✓ Article word count OK: Proven Strategies for Full Body Fat Burn Workout Tips
+- ✓ Article word count OK: Understanding Advanced Full Body Fat Burn Workout Tips Techniques: A Deep Dive
+- ✓ Article word count OK: The History of Full Body Fat Burn Workout Tips: From Beginner to Expert
+- ✓ Article word count OK: Exploring the World of Full Body Fat Burn Workout Tips in 2026: Current Trends
+- ✓ Article word count OK: Why Full Body Fat Burn Workout Tips is Trending in 2026
+- ✓ Article word count OK: The Truth About Advanced Full Body Fat Burn Workout Tips Techniques
+- ✓ Article word count OK: Proven Strategies for Full Body Fat Burn Workout Tips in 2026: Current Trends
+- ✓ Article word count OK: The Ultimate Guide to Full Body Fat Burn Workout Tips for Beginners
+- ✓ Article word count OK: The Best Resources for Common Mistakes in Full Body Fat Burn Workout History
+- ✓ Article word count OK: Full Body Fat Burn Workout History: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Understanding Full Body Fat Burn Workout History in 2026: Current Trends: A Deep Dive
+- ✓ Article word count OK: Full Body Fat Burn Workout History: Everything You Need to Know: Must-Read Insights and Reviews
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout History for Beginners
+- ✓ Article word count OK: Full Body Fat Burn Workout History 101: Complete Beginner's Guide
+- ✓ Article word count OK: The Future of Full Body Fat Burn Workout History: Everything You Need to Know: What to Expect
+- ✓ Article word count OK: Everything You Need to Know About Full Body Fat Burn Workout History Tips and Best Practices
+- ✓ Article word count OK: The Future of Future of Full Body Fat Burn Workout History: What to Expect
+- ✓ Article word count OK: Full Body Fat Burn Workout History 101: Complete Beginner's Guide
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout History
+- ✓ Article word count OK: Mastering Advanced Full Body Fat Burn Workout History Techniques in Easy Steps
+- ✓ Article word count OK: Proven Strategies for Full Body Fat Burn Workout History for Beginners
+- ✓ Article word count OK: Exploring the World of Future of Full Body Fat Burn Workout History
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout History for Beginners
+- ✓ Article word count OK: Mastering Future of Full Body Fat Burn Workout History in Easy Steps
+- ✓ Article word count OK: The Ultimate Guide to Full Body Fat Burn Workout History for Beginners
+- ✓ Article word count OK: Full Body Fat Burn Workout History for Beginners: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Advanced Trending Full Body Fat Burn Workout Techniques: From Beginner to Expert
+- ✓ Article word count OK: Everything You Need to Know About Trending Full Body Fat Burn Workout
+- ✓ Article word count OK: Exploring the World of Trending Full Body Fat Burn Workout Tips and Best Practices
+- ✓ Article word count OK: Why Trending Full Body Fat Burn Workout Tips and Best Practices is Trending in 2026
+- ✓ Article word count OK: Proven Strategies for Future of Trending Full Body Fat Burn Workout
+- ✓ Article word count OK: Proven Strategies for Trending Full Body Fat Burn Workout: Everything You Need to Know
+- ✓ Article word count OK: Essential The History of Trending Full Body Fat Burn Workout Techniques You Should Know
+- ✓ Article word count OK: The Future of The History of Trending Full Body Fat Burn Workout: What to Expect
+- ✓ Article word count OK: Proven Strategies for Trending Full Body Fat Burn Workout for Beginners
+- ✓ Article word count OK: Why Trending Full Body Fat Burn Workout is Trending in 2026
+- ✓ Article word count OK: Mastering The History of Trending Full Body Fat Burn Workout in Easy Steps
+- ✓ Article word count OK: Proven Strategies for Common Mistakes in Trending Full Body Fat Burn Workout
+- ✓ Article word count OK: Advanced Trending Full Body Fat Burn Workout Techniques: From Beginner to Expert
+- ✓ Article word count OK: Why Common Mistakes in Trending Full Body Fat Burn Workout is Trending in 2026
+- ✓ Article word count OK: The Hidden Secrets of The History of Trending Full Body Fat Burn Workout
+- ✓ Article word count OK: Mastering Trending Full Body Fat Burn Workout: Everything You Need to Know in Easy Steps
+- ✓ Article word count OK: Unlock Your The History of Trending Full Body Fat Burn Workout Potential Now!
+- ✓ Article word count OK: Mastering Trending Full Body Fat Burn Workout in 2026: Current Trends in Easy Steps
+- ✓ Article word count OK: Exploring the World of The History of Full Body Fat Burn Workout Tutorials
+- ✓ Article word count OK: The Future of Full Body Fat Burn Workout Tutorials for Beginners: What to Expect
+- ✓ Article word count OK: Understanding Full Body Fat Burn Workout Tutorials: Everything You Need to Know: A Deep Dive
+- ✓ Article word count OK: Essential Full Body Fat Burn Workout Tutorials in 2026: Current Trends Techniques You Should Know
+- ✓ Article word count OK: The Future of Future of Full Body Fat Burn Workout Tutorials: What to Expect
+- ✓ Article word count OK: Full Body Fat Burn Workout Tutorials: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout Tutorials in 2026: Current Trends
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Essential Full Body Fat Burn Workout Tutorials Techniques You Should Know
+- ✓ Article word count OK: Essential Future of Full Body Fat Burn Workout Tutorials Techniques You Should Know
+- ✓ Article word count OK: Mastering Full Body Fat Burn Workout Tutorials Tips and Best Practices in Easy Steps
+- ✓ Article word count OK: The Best Resources for Full Body Fat Burn Workout Tutorials
+- ✓ Article word count OK: Full Body Fat Burn Workout Tutorials for Beginners: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Exploring the World of Advanced Full Body Fat Burn Workout Tutorials Techniques
+- ✓ Article word count OK: Mastering Full Body Fat Burn Workout Tutorials Tips and Best Practices in Easy Steps
+- ✓ Article word count OK: Why Full Body Fat Burn Workout Tutorials Tips and Best Practices is Trending in 2026
+- ✓ Article word count OK: Mastering Full Body Fat Burn Workout Tutorials in Easy Steps
+- ✓ Article word count OK: Future of Full Body Fat Burn Workout Tutorials: Common Mistakes and How to Avoid Them
+- ✓ Ad configuration validated
